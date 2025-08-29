@@ -1,0 +1,11 @@
+{
+  "months": [
+    {
+      "period": "2025-08",
+      "input_tax": {"cgst": 1200.50, "sgst": 1200.50, "igst": 900.00},
+      "output_tax": {"cgst": 1500.00, "sgst": 1500.00, "igst": 300.00},
+      "net_payable": {"cgst": 299.50, "sgst": 299.50, "igst": 0.00},
+      "itc_carry_forward": {"cgst": 0.00, "sgst": 0.00, "igst": 600.00}
+    }
+  ]
+}

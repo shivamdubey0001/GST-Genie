@@ -1,0 +1,9 @@
+{
+  "org_name": "Shivam Traders",
+  "gstin": "09ABCDE1234F1Z5",
+  "state_code": "09",
+  "address": "Lucknow, UP",
+  "round_rule": "nearest", 
+  "currency": "INR",
+  "invoice_series": "ST-25-"
+}

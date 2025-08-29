@@ -1,0 +1,28 @@
+{
+  "sales": [
+    {
+      "inv_no": "ST-25-0001",
+      "date": "2025-08-29",
+      "customer_id": 1,
+      "place_of_supply": "27",
+      "lines": [
+        {"hsn": "9403", "desc": "Study Table", "qty": 2, "unit_price": 4500, "discount": 200, "reverse_charge": false}
+      ],
+      "freight": 0,
+      "round_off": 0
+    }
+  ],
+  "purchases": [
+    {
+      "bill_no": "WK-9832",
+      "date": "2025-08-20",
+      "supplier_id": 1,
+      "place_of_supply": "06",
+      "lines": [
+        {"hsn": "9403", "desc": "Wood Planks", "qty": 30, "unit_price": 300, "discount": 0, "reverse_charge": false}
+      ],
+      "freight": 600,
+      "round_off": 0
+    }
+  ]
+}

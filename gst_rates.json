@@ -1,0 +1,7 @@
+{
+  "hsn": [
+    {"code": "9403", "desc": "Wooden furniture", "rate": 0.18},
+    {"code": "9963", "desc": "Services of repair", "rate": 0.12},
+    {"code": "1001", "desc": "Wheat (exempt)", "rate": 0.0}
+  ]
+}

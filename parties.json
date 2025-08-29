@@ -1,0 +1,9 @@
+{
+  "customers": [
+    {"id": 1, "name": "Akash Retail", "gstin": "27PQRSX5678A1Z2", "state_code": "27", "type": "B2B"},
+    {"id": 2, "name": "Riya (Consumer)", "gstin": null, "state_code": "09", "type": "B2C"}
+  ],
+  "suppliers": [
+    {"id": 1, "name": "WoodKart Pvt Ltd", "gstin": "06LMNOP3456Z9X", "state_code": "06"}
+  ]
+}
